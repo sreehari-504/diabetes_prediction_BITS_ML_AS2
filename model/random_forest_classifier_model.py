@@ -1,0 +1,3 @@
+from sklearn.ensemble import RandomForestClassifier
+
+random_forest_classifier_model = RandomForestClassifier(n_estimators=100, random_state=42)
